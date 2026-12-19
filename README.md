@@ -1,5 +1,10 @@
 # Distributed Job Scheduler
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Queue%20%26%20Locks-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB?style=flat-square&logo=react&logoColor=black)
+
 A production-inspired distributed background job scheduling platform designed for high-availability, safety, and auditable logging. It leverages **PostgreSQL** as a single source of truth for queue states, utilizing transaction-level advisory locks and atomic claiming (`SELECT FOR UPDATE SKIP LOCKED`) to coordinate multiple worker nodes concurrently without race conditions or duplicate execution.
 
 ---
@@ -37,6 +42,13 @@ The database schema is highly normalized and fully detailed below:
 ---
 
 ## Quick Start Guide
+
+### 0. Clone the Repository
+
+```bash
+git clone https://github.com/Methun-21/JobScheduler.git
+cd JobScheduler
+```
 
 ### 1. Prerequisites
 *   Python 3.10+
