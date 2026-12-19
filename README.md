@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,60:1E3A8A,100:2F7BFF&height=190&section=header&text=Distributed%20Job%20Scheduler&fontSize=42&fontColor=E6EDF7&fontAlignY=38&desc=FastAPI%20%C2%B7%20PostgreSQL%20SKIP%20LOCKED%20%C2%B7%20DAG%20Workflows&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Distributed Job Scheduler"/>
+
+</div>
+
 # Distributed Job Scheduler
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
